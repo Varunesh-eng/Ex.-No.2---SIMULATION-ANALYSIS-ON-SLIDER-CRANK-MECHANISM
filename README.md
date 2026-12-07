@@ -1,6 +1,6 @@
 # Ex. No.  - SIMULATION ANALYSIS ON SLIDER CRANK MECHANISM
 
-## DATE: 
+## DATE: 7/12/2026
 
 ## AIM:
 ###   To determine and simulate the displacement, velocity and acceleration analysis for the given slider crank mechanism. 
